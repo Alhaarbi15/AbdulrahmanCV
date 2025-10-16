@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulrahman Alharbi - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="title-section">
+                <h1>Abdulrahman Alharbi</h1>
+                <span class="subtitle">IT Student</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">CV</a></li>
+                    <li><a href="schedule.html">Class Schedule</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="content-wrapper">
+            <!-- Left Sidebar -->
+            <aside class="sidebar">
+                <div class="profile-section">
+                    <img src="images/profile.jpg" alt="Abdulrahman Alharbi" class="profile-img">
+                </div>
+                
+                <!-- Sidebar Navigation -->
+                <div class="sidebar-nav">
+                    <ul>
+                        <li><a href="index.html#about">About Me</a></li>
+                        <li><a href="index.html#education">Education</a></li>
+                        <li><a href="index.html#skills">Skills</a></li>
+                    </ul>
+                </div>
+                
+                <div class="contact-info">
+                    <h3>Contact</h3>
+                    <p><strong>Email:</strong><br>
+                    <a href="mailto:alharbi15ar@gmail.com">alharbi15ar@gmail.com</a></p>
+                    
+                    <p><strong>Phone:</strong><br>
+                    <a href="tel:+966504602836">+966504602836</a></p>
+                </div>
+                
+                <div class="social-icons">
+                    <a href="https://x.com/L_aw18" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/5969/5969020.png" alt="X">
+                    </a>
+                    <a href="https://www.linkedin.com/in/abdulrahman-alharbi-02aa12263/" target="_blank">
+                        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn">
+                    </a>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <main>
+                <!-- Contact Form Section -->
+                <section>
+                    <h2>Contact</h2>
+                    <form action="https://webhook.site/your-unique-url" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name: *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message: *</label>
+                            <textarea id="message" name="message" rows="10" required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Message Type: *</label>
+                            <div class="radio-group">
+                                <label>
+                                    <input type="radio" name="messageType" value="inquiry" required>
+                                    Inquiry
+                                </label>
+                                <label>
+                                    <input type="radio" name="messageType" value="complaint" required>
+                                    Complaint
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </section>
+            </main>
+        </div>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 Abdulrahman Alharbi</p>
+        </footer>
+    </div>
+</body>
+</html>
